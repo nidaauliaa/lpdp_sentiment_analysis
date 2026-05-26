@@ -1,0 +1,3 @@
+Metode,Cara Kerja,Kelebihan,Kekurangan
+Lexicon-based,Pencocokan kamus/aturan,"Cepat, transparan, tanpa data latih","Kaku, gagal di sarkasme"
+Machine Learning,Pembelajaran pola dari data,"Akurasi tinggi, paham konteks","Butuh data besar, proses training lama"
